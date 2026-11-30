@@ -1,6 +1,8 @@
 import SiteShell from "@/components/SiteShell";
 import Hero from "@/components/Hero";
-import BlackFriday from "@/components/BlackFriday";
+// Seasonal promo slot, off between campaigns. Restore both lines to bring it back;
+// offer details live in src/lib/blackFriday.ts.
+// import BlackFriday from "@/components/BlackFriday";
 import Disciplines from "@/components/Disciplines";
 import VideoShowcase from "@/components/VideoShowcase";
 import Coach from "@/components/Coach";
@@ -17,7 +19,7 @@ export default function Home() {
   return (
     <SiteShell>
       <Hero />
-      <BlackFriday />
+      {/* <BlackFriday /> */}
       <Disciplines />
       <VideoShowcase />
       <Coach />
