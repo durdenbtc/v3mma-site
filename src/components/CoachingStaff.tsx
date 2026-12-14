@@ -2,23 +2,6 @@ import Image from "next/image";
 
 const coaches = [
   {
-    name: "Barrington Bishop",
-    role: "MMA & Grappling Coach",
-    schedule: "Wednesdays & Fridays, 6pm",
-    image: "/images/barrington-bishop.jpg",
-    bio: `A Port St. Lucie local, Barrington is a pro MMA fighter (5-4) and a
-      two-time amateur champion at 170 and 185. He's had 25 fights, cornered
-      50+, taken first at NAGA and Newbreed, and works on staff at Rise of
-      a Warrior, Florida's biggest amateur promotion. Seven years of coaching,
-      built on fundamental striking, lower-body takedowns, and practical
-      submissions. The basics work.`,
-    specialties: ["MMA", "Striking", "Takedowns", "Submission Grappling"],
-    links: {
-      instagram: null,
-      tapology: null,
-    },
-  },
-  {
     name: "Chad Ritter",
     role: "Striking & Boxing Coach",
     schedule: "Tuesdays & Thursdays, 7–8pm — Advanced Striking / Boxing (Invite-Only)",
@@ -33,6 +16,23 @@ const coaches = [
       instagram: "https://www.instagram.com/chadalanritter/",
       tapology:
         "https://www.tapology.com/fightcenter/fighters/142023-zchad-ritter",
+    },
+  },
+  {
+    name: "Barrington Bishop",
+    role: "MMA & Grappling Coach",
+    schedule: "Wednesdays & Fridays, 6–7pm — MMA (Adults)",
+    image: "/images/barrington-bishop.jpg",
+    bio: `A Port St. Lucie local, Barrington is a pro MMA fighter (5-4) and a
+      two-time amateur champion at 170 and 185. He's had 25 fights, cornered
+      50+, taken first at NAGA and Newbreed, and works on staff at Rise of
+      a Warrior, Florida's biggest amateur promotion. Seven years of coaching,
+      built on fundamental striking, lower-body takedowns, and practical
+      submissions. The basics work.`,
+    specialties: ["MMA", "Striking", "Takedowns", "Submission Grappling"],
+    links: {
+      instagram: null,
+      tapology: null,
     },
   },
   {

@@ -97,7 +97,7 @@ export default function BoxingPage() {
         },
         {
           q: "How is this different from other boxing gyms in Port St. Lucie?",
-          a: "Two things: class size and coaching. Most boxing gyms pack 30-40 people into a class with one instructor. At V3 MMA, you train in groups of 15 or less with a professional MMA fighter who coaches every class personally. Plus, your membership includes access to kickboxing, Muay Thai, BJJ, and every other discipline — not just boxing.",
+          a: "Two things: class size and coaching. Most boxing gyms pack 30-40 people into a class with one instructor. At V3 MMA, you train in small groups coached by professional fighters. Plus, your membership includes access to kickboxing, Muay Thai, BJJ, and every other discipline — not just boxing.",
         },
         {
           q: "What should I bring to my first boxing class?",

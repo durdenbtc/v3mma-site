@@ -72,8 +72,8 @@ export default function VideoShowcase() {
             This Is V3 MMA
           </h2>
           <p className="text-slate-200 text-base sm:text-lg max-w-xl mx-auto mb-12 sm:mb-16 drop-shadow-md">
-            Port St. Lucie&apos;s only semi-private MMA gym — where every class is
-            capped at 15 and coached by a pro fighter.
+            Port St. Lucie&apos;s only semi-private MMA gym — small classes, coached
+            by pro fighters.
           </p>
 
           {/* SEO-rich feature grid */}

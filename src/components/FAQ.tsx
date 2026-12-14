@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "What makes V3 different from other MMA gyms in Port St. Lucie?",
     answer:
-      `Three things: class size (small, focused groups, so you actually get coached), price (${silverPrice}/month for unlimited access to all disciplines), and our coaching (Shane Mistretta is an active professional fighter, not just a fitness instructor). V3 MMA is the most affordable semi-private MMA gym in Port St. Lucie — and the only one where every class is coached by a verified pro fighter.`,
+      `Three things: class size (small, focused groups, so you actually get coached), price (${silverPrice}/month for unlimited access to all disciplines), and our coaching (Shane Mistretta is an active professional fighter, not just a fitness instructor). V3 MMA is the most affordable semi-private MMA gym in Port St. Lucie, with three professional fighters on the coaching staff.`,
   },
   {
     question: "Where is V3 MMA located in Port St. Lucie?",

@@ -99,7 +99,7 @@ const faqJsonLd = {
       name: "What makes V3 MMA different from other gyms in Port St. Lucie?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: `Three things: class size (small, focused groups), price (${silverPrice}/month for unlimited access to all disciplines), and coaching (Shane Mistretta is an active professional MMA fighter, not just a fitness instructor). V3 MMA is the most affordable semi-private MMA gym in Port St. Lucie and the only one where every class is coached by a verified pro fighter.`,
+        text: `Three things: class size (small, focused groups), price (${silverPrice}/month for unlimited access to all disciplines), and coaching (Shane Mistretta is an active professional MMA fighter, not just a fitness instructor). V3 MMA is the most affordable semi-private MMA gym in Port St. Lucie, with three professional fighters on the coaching staff.`,
       },
     },
     {
@@ -145,9 +145,16 @@ const jsonLd = {
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Wednesday"],
+      dayOfWeek: ["Monday"],
       opens: "17:00",
       closes: "18:00",
+    },
+    {
+      // 5pm kids, then 6pm adult MMA.
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Wednesday", "Friday"],
+      opens: "17:00",
+      closes: "19:00",
     },
     {
       "@type": "OpeningHoursSpecification",
@@ -161,12 +168,6 @@ const jsonLd = {
       dayOfWeek: ["Tuesday", "Thursday"],
       opens: "17:00",
       closes: "20:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Friday"],
-      opens: "17:00",
-      closes: "18:00",
     },
     {
       "@type": "OpeningHoursSpecification",

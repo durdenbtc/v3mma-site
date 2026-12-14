@@ -49,10 +49,10 @@ export default function Coach() {
             </p>
 
             <p className="text-slate-300 leading-relaxed mb-6">
-              At V3 MMA, Shane coaches every class personally. Whether you&apos;re walking
-              in for your first day or sharpening your skills for competition, you get
-              real instruction from someone who&apos;s lived it &mdash; not a
-              rotating cast of part-time trainers.
+              Shane runs the program at V3 MMA and coaches on the mats himself. Whether
+              you&apos;re walking in for your first day or sharpening your skills for
+              competition, you get real instruction from someone who&apos;s lived it,
+              backed by a staff of coaches who&apos;ve competed too.
             </p>
 
             {/* Stats row */}
@@ -136,8 +136,8 @@ export default function Coach() {
         {/* Bottom value prop */}
         <div className="mt-8 sm:mt-10 text-center">
           <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
-            Most gyms in Port St. Lucie rotate instructors or hire trainers who&apos;ve never competed.
-            V3 MMA is the only gym in the area where every class is coached by a verified professional fighter.
+            Most gyms in Port St. Lucie hire trainers who&apos;ve never competed.
+            At V3 MMA, three of your four coaches have fought professionally.
           </p>
         </div>
 
