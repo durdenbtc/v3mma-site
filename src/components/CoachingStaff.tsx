@@ -2,6 +2,23 @@ import Image from "next/image";
 
 const coaches = [
   {
+    name: "Barrington Bishop",
+    role: "MMA & Grappling Coach",
+    schedule: "Wednesdays & Fridays, 6pm",
+    image: "/images/barrington-bishop.jpg",
+    bio: `A Port St. Lucie local, Barrington is a pro MMA fighter (5-4) and a
+      two-time amateur champion at 170 and 185. He's had 25 fights, cornered
+      50+, taken first at NAGA and Newbreed, and works on staff at Rise of
+      a Warrior, Florida's biggest amateur promotion. Seven years of coaching,
+      built on fundamental striking, lower-body takedowns, and practical
+      submissions. The basics work.`,
+    specialties: ["MMA", "Striking", "Takedowns", "Submission Grappling"],
+    links: {
+      instagram: null,
+      tapology: null,
+    },
+  },
+  {
     name: "Chad Ritter",
     role: "Striking & Boxing Coach",
     schedule: "Tuesdays & Thursdays, 7–8pm — Advanced Striking / Boxing (Invite-Only)",
@@ -43,7 +60,7 @@ export default function CoachingStaff() {
           The Coaching Staff
         </p>
 
-        <div className="grid sm:grid-cols-2 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {coaches.map((coach) => (
             <div
               key={coach.name}
@@ -56,7 +73,7 @@ export default function CoachingStaff() {
                   alt={`${coach.name} — ${coach.role} at V3 MMA`}
                   fill
                   className="object-cover object-top"
-                  sizes="(max-width: 640px) 100vw, 50vw"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-[#0f1729] to-transparent" />
               </div>
