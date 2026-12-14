@@ -177,10 +177,10 @@ export default function DisciplinePage({
             Coached by a Pro Fighter
           </h2>
           <p className="text-slate-400 text-lg max-w-2xl mx-auto mb-6">
-            Shane Mistretta (5-4 pro, 10-4 amateur) coaches every {discipline.toLowerCase()} class personally. He&apos;s competed on FFC and Combat Night, and brings real fight experience to every session — not just textbook technique.
+            Head coach Shane Mistretta (5-4 pro, 10-4 amateur) has competed on FFC and Combat Night, and he and his staff bring real fight experience to every {discipline.toLowerCase()} session — not just textbook technique.
           </p>
           <p className="text-slate-500 text-sm">
-            V3 MMA is the only gym in {seoLocation} where every class is led by a verified professional fighter.
+            Three of V3 MMA&apos;s four coaches have fought professionally.
           </p>
         </div>
       </section>

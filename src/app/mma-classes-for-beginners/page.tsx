@@ -32,7 +32,7 @@ export default function BeginnerMMAPage() {
     <DisciplinePage
       discipline="Beginner MMA"
       tagline="Never trained before? Neither had most of our members."
-      heroDescription="V3 MMA is built for people starting from zero. Our classes cover boxing, kickboxing, Muay Thai, wrestling, and BJJ — and every single one is designed to be accessible to complete beginners. With small, focused groups, you won't get lost in a crowd. Coach Shane Mistretta (professional MMA fighter) teaches every technique from scratch and personally corrects your form."
+      heroDescription="V3 MMA is built for people starting from zero. Our classes cover boxing, kickboxing, Muay Thai, wrestling, and BJJ — and every single one is designed to be accessible to complete beginners. With small, focused groups, you won't get lost in a crowd. Head coach Shane Mistretta (professional MMA fighter) and his staff teach every technique from scratch and correct your form in person."
       imageSrc="/images/142dd1814f7b.jpg"
       imageAlt="Beginner MMA classes at V3 MMA in Port St. Lucie, FL"
       benefits={[

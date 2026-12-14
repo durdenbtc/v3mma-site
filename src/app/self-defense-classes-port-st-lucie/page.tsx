@@ -30,7 +30,7 @@ export default function SelfDefensePage() {
     <DisciplinePage
       discipline="Self-Defense"
       tagline="Real self-defense skills — not theory, not choreography."
-      heroDescription="Our classes teach practical self-defense through real martial arts disciplines: boxing for striking, Muay Thai for close-range fighting, and Brazilian Jiu-Jitsu for ground control. You'll learn to defend yourself standing and on the ground — skills that actually work in real situations. Every class is coached by Shane Mistretta, an active professional MMA fighter."
+      heroDescription="Our classes teach practical self-defense through real martial arts disciplines: boxing for striking, Muay Thai for close-range fighting, and Brazilian Jiu-Jitsu for ground control. You'll learn to defend yourself standing and on the ground — skills that actually work in real situations. The program is run by head coach Shane Mistretta, an active professional MMA fighter."
       imageSrc="/images/142dd1814f7b.jpg"
       imageAlt="Self-defense classes at V3 MMA in Port St. Lucie, FL"
       benefits={[
